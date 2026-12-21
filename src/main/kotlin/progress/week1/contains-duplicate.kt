@@ -2,12 +2,13 @@ package progress.week1
 
 
 fun containsDuplicate(nums: IntArray): Boolean {
-    val sortNum = nums.toSet().sorted()
+    val hasset = hashSetOf<Int>()
+    println(hasset.toString())
 
-    val tolst = nums.union(setOf(5,4,712,2,5,3,9))
-    println("$sortNum \n tolst = $tolst ")
-
-    return nums.size != sortNum.size
+    for (num in nums) {
+        if (!hasset.add(num)) return true
+    }
+    return false
 }
 
 
