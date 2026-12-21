@@ -35,7 +35,7 @@
 
 Learn: hash map/set, frequency counting, prefix sums.
 
-- [ ] [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) — Easy
+- [x] [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) — Easy
 - [ ] [Valid Anagram](https://leetcode.com/problems/valid-anagram/) — Easy
 - [ ] [Two Sum](https://leetcode.com/problems/two-sum/) — Easy
 - [ ] [Majority Element](https://leetcode.com/problems/majority-element/) — Easy
