@@ -17,7 +17,6 @@ class `group Anagrams` {
 }
 
 
-
 fun main() {
     val strs = arrayOf("eat", "tea", "tan", "ate", "nat", "bat")
     val ans = `group Anagrams`().groupAnagrams(strs)

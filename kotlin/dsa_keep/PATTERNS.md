@@ -102,3 +102,9 @@ fun dfs(start: Int, path: MutableList<Int>) {
 
 - 
 -
+
+## My solved patterns
+
+| Pattern | Problems solved (names) | Clue that told me | Template idea in 1 line |
+|---|---|---|---|
+| Hash map (canonical key) | Group Anagrams |  | Sort each word’s characters to form a shared key, then append the word to that key’s list. |
