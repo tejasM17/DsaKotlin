@@ -2,10 +2,20 @@ package org.example
 
 
 fun main() {
-    val map = HashMap<String, MutableList<String>>();
-    map["fruits"] = mutableListOf("apple", "banana"); println(map["fruits"])
+    val name = "Tejas";
+    println(name)
 
-    map.containsKey("fruits"); for ((key, values) in map) { println("$key -> $values") }
+    var age = 20;
+    println(age)
 
-    map.getOrPut("fruits") { mutableListOf() }.add("banana")
+    age = 21
+
+    println(age)
+    val nums = intArrayOf(5, 15, 25, 35);
+    val left = intArrayOf()
+
+    for (i in 0 until nums.size ) {
+        left[i] = left[i - 1] * nums[i - 1]
+    }
+    println(left.contentToString())
 }
