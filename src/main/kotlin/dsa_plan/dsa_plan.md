@@ -42,7 +42,7 @@ Learn: hash map/set, frequency counting, prefix sums.
 - [x] [Group Anagrams](https://leetcode.com/problems/group-anagrams/) — Medium
 - [x] [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) — Medium
 - [x] [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) — Medium
-- [ ] [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) — Medium
+- [x] [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) — Medium
 - [ ] [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) — Medium
 - [ ] [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) — Medium
 - [ ] [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) — Medium

@@ -1,21 +1,23 @@
 package org.example
 
 
-fun main() {
-    val name = "Tejas";
-    println(name)
+fun firstRepeat(arr: IntArray): Int {
+    val set = HashSet<Int>()
+    if (arr.isEmpty()) return  -1
+    var repeate = 0
+    for (i in arr) {
+        if (!set.add(i)){
+            repeate = i
+            return -1
+        }
 
-    var age = 20;
-    println(age)
-
-    age = 21
-
-    println(age)
-    val nums = intArrayOf(5, 15, 25, 35);
-    val left = intArrayOf()
-
-    for (i in 0 until nums.size ) {
-        left[i] = left[i - 1] * nums[i - 1]
     }
-    println(left.contentToString())
+    return repeate
 }
+
+fun main() {
+    val arr = intArrayOf(5, 5, 2, 8, 2, 5, 2)
+    val ans = firstRepeat(arr)
+    println(ans)
+}
+
