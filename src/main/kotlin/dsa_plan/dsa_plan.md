@@ -60,8 +60,8 @@ Learn: left/right pointers, fixed vs variable window.
 
 - [x] [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) — Easy
 - [x] [Move Zeroes](https://leetcode.com/problems/move-zeroes/) — Easy  [extra : [remove elements](https://leetcode.com/problems/remove-element/description/), [Remove Duplicates](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)]
-- [ ] [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) — Easy
-- [ ] [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) — Medium
+- [x] [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) — Easy
+- [x] [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) — Medium
 - [ ] [3Sum](https://leetcode.com/problems/3sum/) — Medium
 - [ ] [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) — Medium
 - [ ] [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) — Medium
