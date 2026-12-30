@@ -2,7 +2,15 @@ package progress.week2
 
 class Best_Time_to_Buy_and_Stock {
     fun maxProfit(prices: IntArray): Int {
+        var buy = Int.MAX_VALUE
+        var profit = 0
 
+        for (price in prices) {
+            if (price < buy) buy = price
+            if (price - buy > profit) profit = price - buy
+        }
+
+        return profit
     }
 }
 
